@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: lightgray;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: rgb(76, 0, 139);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+    nav ul li {
+        display: inline;
+        margin: 0 15px;
+    }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+section {
+    padding: 20px;
+    text-align: center;
+}
+
+h2 {
+    color: rgb(0, 111, 139);
+}
+
+.search-box {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.book-card {
+    background-color: white;
+    border: 1px solid black;
+    width: 250px;
+    padding: 10px;
+    margin: 10px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+    .book-card img {
+        margin-top: 10px;
+    }
+
+button {
+    background-color: rgb(255, 102, 0);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+button {
+    background-color: rgb(139, 0, 116);
+}
+
+input {
+    padding: 8px;
+    width: 250px;
+}
+
+textarea {
+    width: 250px;
+    height: 100px;
+}
+
+form input,
+form textarea {
+    display: block;
+    margin: 10px auto;
+}
